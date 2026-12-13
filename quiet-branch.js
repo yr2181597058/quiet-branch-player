@@ -261,6 +261,8 @@
     return {
       snapshot, choose, pause, togglePlay, next, restart,
       destroy() {
+        // A host can run cleanup twice, even after mounting a new story.
+        if (disposed) return;
         disposed = true; haltClock(); events.abort(); root.replaceChildren();
         for (const key of ['scene', 'state', 'motion']) delete root.dataset[key];
       }

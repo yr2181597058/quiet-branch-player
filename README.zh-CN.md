@@ -1,8 +1,8 @@
 # Quiet Branch｜互动短片播放器
 
-[English](README.md) · 首个公开版本
+[在线试玩《末班渡船》](https://yr2181597058.github.io/quiet-branch-player/) · [下载 ZIP](https://github.com/yr2181597058/quiet-branch-player/archive/refs/heads/main.zip) · [English](README.md)
 
-示例《末班渡船》有六个场景、两个结局。选择直接出现在画面里，等观众决定再播。画面由内嵌 SVG 和 CSS 绘制，全程无声，不联网，无需账号、安装依赖或构建。
+把一个文件夹发给读者，就能让他们离线体验你的互动故事。示例《末班渡船》有六个场景、两个结局，默认英文，可切换中文。选择直接出现在画面里，等观众决定再播。画面由内嵌 SVG 和 CSS 绘制，全程无声，不联网，无需账号、安装依赖或构建。
 
 ## 体验
 
@@ -17,6 +17,8 @@
 
 ## 换成自己的故事
 
+先打开 [最小模板](https://yr2181597058.github.io/quiet-branch-player/starter/)，也可以解压后本地打开 `starter/index.html`。编辑 `starter/story.js` 即可修改路线和文字，模板包含四幕和两个结局。
+
 保留 `quiet-branch.js` 和 `quiet-branch.css`，把 `scene.js` 换成自己的本地示例。最短挂载代码见 [英文说明](README.md)。原示例也展示了竖屏如何重新构图，以及怎样替换控件文字。
 
 `QuietBranch.mount(容器, { start, scenes, render })` 接收起点 ID、场景列表和绘图函数。每幕需要唯一字符串 `id` 与 `title`，可填 `body`。三类镜头：
@@ -30,5 +32,11 @@
 路线必须能从起点到达所有镜头，不能有环或失效跳转。`render(镜头, 序号)` 每次返回新元素，例如装饰性 SVG。关键信息写进标题和正文，使用可信脚本和素材。传入 `develop: false` 可默认关闭显影。
 
 调用 `snapshot()` 或监听容器的 `qbchange` 事件可查看当前镜头、播放状态、已用毫秒数和路线。`choose(序号)` 从 0 编号。重新挂载前调用 `destroy()`。
+
+## 自测与反馈
+
+保持标签页在前台，打开 `tests/index.html` 或[在线自测](https://yr2181597058.github.io/quiet-branch-player/tests/)。测试覆盖路线校验、不同结局、重播、键盘操作与重复挂载，无需安装依赖。
+
+发现问题或用它讲了一个故事？欢迎[提交 Issue](https://github.com/yr2181597058/quiet-branch-player/issues)，附浏览器、复现步骤与预期行为。
 
 `MANIFEST.sha256` 列出源文件校验值。本项目采用 [MIT 许可证](LICENSE)。

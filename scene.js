@@ -173,5 +173,5 @@
   for (const button of document.querySelectorAll('[data-lang]')) {
     button.addEventListener('click', () => load(button.dataset.lang));
   }
-  load(navigator.language.toLowerCase().startsWith('zh') ? 'zh' : 'en');
+  load('en');
 })();
