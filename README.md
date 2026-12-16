@@ -6,6 +6,18 @@ Quiet Branch lets you share an interactive story as a folder. Open the demo and 
 
 Use it for a short interactive film, a visual story, or a branching lesson. The six-scene English and Chinese demo uses inline SVG, CSS and plain JavaScript. There are no dependencies, accounts, media downloads or build steps.
 
+## Ecdysis case study: White Jiao, early vs. later
+
+Ecdysis is a separate cinematic project. These two short, silent in-game excerpts show the original white serpent and a later revision of the same character. They are different shots, not a controlled same-camera comparison.
+
+| Early prototype | Later revision |
+| --- | --- |
+| [![Early White Jiao](showcase/white-jiao/white-jiao-early.jpg)](https://yr2181597058.github.io/quiet-branch-player/showcase/white-jiao/#early) | [![Later White Jiao](showcase/white-jiao/white-jiao-later.jpg)](https://yr2181597058.github.io/quiet-branch-player/showcase/white-jiao/#later) |
+| [Watch early clip](https://yr2181597058.github.io/quiet-branch-player/showcase/white-jiao/#early) · [MP4](https://raw.githubusercontent.com/yr2181597058/quiet-branch-player/main/showcase/white-jiao/white-jiao-early.mp4) | [Watch later clip](https://yr2181597058.github.io/quiet-branch-player/showcase/white-jiao/#later) · [MP4](https://raw.githubusercontent.com/yr2181597058/quiet-branch-player/main/showcase/white-jiao/white-jiao-later.mp4) |
+| Rounder red eye and a smoother head outline. | Tighter eyelids, more defined scales, and a clearer jaw-to-neck transition. |
+
+The footage is a showcase, not part of the MIT-licensed player. The film, 3D models, and project source are not included.
+
 ## Try it
 
 Unzip the folder and open **index.html** in a modern browser with JavaScript enabled. Keep the CSS and both scripts beside it. Start the ferry and wait 4.6 seconds. The film holds until you choose:

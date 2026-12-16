@@ -4,6 +4,18 @@
 
 把一个文件夹发给读者，就能让他们离线体验你的互动故事。示例《末班渡船》有六个场景、两个结局，默认英文，可切换中文。选择直接出现在画面里，等观众决定再播。画面由内嵌 SVG 和 CSS 绘制，全程无声，不联网，无需账号、安装依赖或构建。
 
+## 《蜕》案例：白蛇早期与后期
+
+《蜕》是独立于本播放器的影视互动项目。下面两段无声实机片段展示同一只白蛇（白蛟）的早期与后期版本，使用不同机位，不是同机位测试。
+
+| 早期原型 | 后期版本 |
+| --- | --- |
+| [![早期白蛇](showcase/white-jiao/white-jiao-early.jpg)](https://yr2181597058.github.io/quiet-branch-player/showcase/white-jiao/#early) | [![后期白蛇](showcase/white-jiao/white-jiao-later.jpg)](https://yr2181597058.github.io/quiet-branch-player/showcase/white-jiao/#later) |
+| [播放早期](https://yr2181597058.github.io/quiet-branch-player/showcase/white-jiao/#early) · [MP4](https://raw.githubusercontent.com/yr2181597058/quiet-branch-player/main/showcase/white-jiao/white-jiao-early.mp4) | [播放后期](https://yr2181597058.github.io/quiet-branch-player/showcase/white-jiao/#later) · [MP4](https://raw.githubusercontent.com/yr2181597058/quiet-branch-player/main/showcase/white-jiao/white-jiao-later.mp4) |
+| 红瞳更圆，头部轮廓更平顺。 | 眼睑收紧，鳞片层次和下颌到颈部的衔接更清楚。 |
+
+短片仅供展示，不随播放器采用 MIT 授权；不包含正片、模型或《蜕》的项目源码。
+
 ## 体验
 
 解压后用启用 JavaScript 的现代浏览器打开 **index.html**，保留同目录的样式表和两个脚本。点「启航」后，约 4.6 秒到岔口。此时没有倒计时，也不能跳过选择。
